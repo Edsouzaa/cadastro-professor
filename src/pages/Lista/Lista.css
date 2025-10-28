@@ -1,0 +1,150 @@
+/* Container principal */
+.lista-container {
+  max-width: 900px;        /* limite máximo de largura */
+  margin: 30px auto;       /* centraliza horizontalmente */
+  padding: 20px 25px;
+  background-color: #222639;
+  border-radius: 14px;
+  box-shadow: 0 0 18px rgba(0, 150, 200, 0.4);
+  color: #ddd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  overflow-x: hidden;      /* previne overflow horizontal */
+}
+
+/* Título */
+.lista-container h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Lista principal */
+.lista-container > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Cada card dentro da lista */
+.lista-container > ul > ul {
+  list-style: none;
+  margin-bottom: 30px;
+  padding: 0;
+}
+
+/* Item da lista - cartão */
+.edit-card, 
+.lista-container > ul > ul > li {
+  background-color: #2f3350;
+  border-radius: 14px;
+  padding: 25px 30px;
+  box-shadow: 0 0 12px rgba(0, 150, 200, 0.25);
+  box-sizing: border-box;
+  max-width: 100%;
+  word-wrap: break-word;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* espaçamento interno */
+}
+
+/* Labels */
+.edit-card span,
+.lista-container span {
+  font-weight: 600;
+  color: #a8c4e9;
+  margin-bottom: 6px;
+  display: block;
+  font-size: 1rem;
+}
+
+/* Inputs e selects */
+.edit-card input[type="text"],
+.edit-card input[type="email"],
+.edit-card input[type="tel"],
+.edit-card select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  background-color: #3b3f65;
+  color: #eee;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edit-card input[type="text"]:focus,
+.edit-card input[type="email"]:focus,
+.edit-card input[type="tel"]:focus,
+.edit-card select:focus {
+  outline: none;
+  background-color: #5262aa;
+  box-shadow: 0 0 10px #00bcd4;
+}
+
+/* Parágrafos da exibição normal */
+.lista-container p {
+  margin: 5px 0;
+  line-height: 1.4;
+  font-size: 1rem;
+  word-wrap: break-word;
+}
+
+/* Botões */
+.edit-card button,
+.lista-container button {
+  margin-top: 15px;
+  align-self: flex-start;
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  background-color: #00bcd4;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.edit-card button:hover,
+.lista-container button:hover {
+  background-color: #0097a7;
+}
+
+/* Botões de editar e deletar ficam juntos com espaçamento */
+.lista-container > ul > ul > li > button {
+  margin-right: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+  .lista-container {
+    margin: 20px 10px;
+    padding: 15px 20px;
+  }
+
+  .edit-card,
+  .lista-container > ul > ul > li {
+    padding: 20px 20px;
+  }
+
+  .edit-card input[type="text"],
+  .edit-card input[type="email"],
+  .edit-card input[type="tel"],
+  .edit-card select,
+  .lista-container button {
+    font-size: 0.95rem;
+  }
+
+  .lista-container h2 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+  }
+}
+.lista-container {
+  max-height: 600px;      /* altura máxima (ajuste para o que desejar) */
+  overflow-y: auto;       /* habilita rolagem vertical se ultrapassar a altura */
+}

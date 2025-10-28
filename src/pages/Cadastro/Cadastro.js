@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-//import "./Cadastro.css";
+import "./Cadastro.css";
 
 function Cadastro({contacts, setContacts}){
     const [name, setName] = useState("");
@@ -39,7 +39,7 @@ function Cadastro({contacts, setContacts}){
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        const newContact = {id: Date.now(), name, CPF, matricula, formacao, email, phone, logradouro, complemento, cidade, CEP, uf};
+        const newContact = {id: Date.now(), name, CPF, matricula, formacao, email, phone, logradouro, numero, complemento, numero, cidade, CEP, uf};
         setContacts({...contacts, newContact});
         setName("");
         setPhone("");

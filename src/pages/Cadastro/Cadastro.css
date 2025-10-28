@@ -1,0 +1,177 @@
+/* Container principal */
+.cadastro-container {
+  position: absolute;
+  top: 0;
+  left: 220px; /* largura da navbar */
+  right: 0;
+  bottom: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #2e2e4f, #1e1e2f);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column; /* empilha os elementos verticalmente */
+  align-items: center;    /* centraliza horizontalmente */
+  justify-content: flex-start; /* começa do topo */
+}
+
+/* Título principal */
+.cadastro-container > h2 {
+  text-align: center;     /* centraliza o texto */
+  font-size: 2rem;
+  color: #00bcd4;
+  margin-bottom: 20px;
+  width: 100%;            /* garante que o h2 ocupe toda a largura do container */
+}
+
+/* Formulário */
+.cadastro-container form {
+  background-color: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Inputs e Selects */
+.cadastro-container input,
+.cadastro-container select {
+  background-color: rgba(255, 255, 255, 0.08); /* leve transparência para combinar com o fundo */
+  border: 1px solid rgba(255, 255, 255, 0.3);  /* borda clara */
+  border-radius: 8px;
+  color: #fff;
+  padding: 12px 15px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+/* Placeholder mais claro */
+.cadastro-container input::placeholder,
+.cadastro-container select::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+}
+
+/* Efeito de foco */
+.cadastro-container input:focus,
+.cadastro-container select:focus {
+  border-color: #00bcd4;          /* destaque azul */
+  background-color: rgba(0, 188, 212, 0.1); /* leve brilho azul */
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.4);
+  transform: scale(1.02);         /* efeito sutil de zoom */
+}
+
+/* Inputs tipo number/tel/email */
+.cadastro-container input[type="number"],
+.cadastro-container input[type="tel"],
+.cadastro-container input[type="email"] {
+  letter-spacing: 0.5px;
+}
+
+/* Selects com seta customizada */
+.cadastro-container select {
+  appearance: none;              /* remove estilo padrão */
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2210%22%20height%3D%227%22%20viewBox%3D%220%200%2010%207%22%20fill%3D%22none%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M0.5%200.5L5%206L9.5%200.5H0.5Z%22%20fill%3D%22white%22/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  padding-right: 40px; /* espaço para a seta */
+}
+
+/* Responsividade dos inputs */
+@media (max-width: 768px) {
+  .cadastro-container input,
+  .cadastro-container select {
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+}
+
+.cadastro-container button {
+  background: linear-gradient(135deg, #00bcd4, #0097a7);
+  border: none;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 188, 212, 0.4);
+  align-self: center; /* centraliza horizontalmente */
+  margin-top: 20px;   /* espaço do botão em relação aos inputs */
+}
+
+/* Hover */
+.cadastro-container button:hover {
+  background: linear-gradient(135deg, #0097a7, #00bcd4);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 188, 212, 0.5);
+}
+
+/* Click */
+.cadastro-container button:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 3px 8px rgba(0, 188, 212, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .cadastro-container button {
+    width: 80%; /* botão ocupa boa parte da tela em mobile */
+  }
+}
+
+/* Estilo para todos os selects */
+.cadastro-container select {
+  background-color: rgba(255, 255, 255, 0.08); /* fundo levemente transparente */
+  color: #ffffff; /* cor do texto (vai mudar via option abaixo) */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  width: 100%;
+  appearance: none; /* remove seta padrão */
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2210%22%20height%3D%227%22%20viewBox%3D%220%200%2010%207%22%20fill%3D%22none%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M0.5%200.5L5%206L9.5%200.5H0.5Z%22%20fill%3D%22white%22/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+  padding-right: 40px;
+}
+
+/* Texto das options */
+.cadastro-container select option {
+  background-color: rgba(0, 0, 0, 0.9); /* fundo das opções dropdown */
+  color: #ffffff; /* texto visível */
+}
+
+/* Placeholder (primeira option sem valor) */
+.cadastro-container select option[value=""] {
+  color: rgba(255, 255, 255, 0.6); /* placeholder mais claro */
+  font-style: italic;
+}
+
+/* Efeito de foco */
+.cadastro-container select:focus {
+  border-color: #00bcd4;
+  background-color: rgba(0, 188, 212, 0.1); /* leve brilho azul */
+  box-shadow: 0 0 8px rgba(0, 188, 212, 0.4);
+  transform: scale(1.02);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .cadastro-container select {
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+}

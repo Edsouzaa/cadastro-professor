@@ -1,0 +1,73 @@
+/* Navbar.css */
+.navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  width: 220px;
+  background-color: #1e1e2f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden; /* evita qualquer overflow visual */
+  box-sizing: border-box;
+}
+
+.navbar h2 {
+  margin-bottom: 40px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.navbar li {
+  width: 100%;
+  margin: 10px 0;
+}
+
+.navbar a {
+  display: block;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 10px 20px;
+  width: 100%;
+  box-sizing: border-box; /* garante que o padding não aumente a largura total */
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #343454;
+  color: #00bcd4;
+}
+
+.navbar button {
+  margin-top: auto;
+  margin-bottom: 20px;
+  background-color: #ff5252;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  width: 80%;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.navbar button:hover {
+  background-color: #ff1744;
+}
+
+/* evita que o conteúdo principal fique sob a navbar */
+body {
+  margin-left: 220px;
+  box-sizing: border-box;
+}
